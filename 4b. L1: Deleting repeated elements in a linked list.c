@@ -2,29 +2,29 @@ struct ListNode* deleteDuplicates(struct ListNode* head)
 {
     struct ListNode *temp, *current;
 
-    if (head == NULL)
+    if (head==NULL)
     {
         printf("List is empty\n");
-        return NULL;
+        return;
     }
 
-    current = head;
-    temp = current;
+    current=head;
+    temp=current;
 
-    while (current != NULL)
+    while (current!=NULL)
     {
-        if (temp->next == NULL)
+        if (temp->next==NULL)
         {
-            current = current->next;
-            temp = current;
+            current=current->next;
+            temp=current;
         }
-        else if (current->val == temp->next->val)
+        else if (current->val==temp->next->val)
         {
-            temp->next = temp->next->next;
+            temp->next=temp->next->next;
         }
         else
         {
-            temp = temp->next;
+            temp=temp->next;
         }
     }
 
