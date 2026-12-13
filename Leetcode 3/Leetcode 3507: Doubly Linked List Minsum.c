@@ -69,3 +69,11 @@ while(head!=NULL)
 }
 return ops;
 }
+
+int main(void) {
+    int nums[] = {5, 2, 3, 1};
+    int size = sizeof(nums) / sizeof(nums[0]);
+    int result = minimumPairRemoval(nums, size);
+    printf("Minimum operations: %d\n", result);
+    return 0;
+}
